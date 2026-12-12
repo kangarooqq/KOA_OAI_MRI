@@ -1,0 +1,17 @@
+# Recorded analysis environment: Python 3.9.23.
+# Pins below are documented versions, not a tested single-environment lockfile.
+numpy==2.0.2
+pandas==2.3.3
+scipy==1.13.1
+statsmodels==0.14.6
+scikit-learn==1.6.1
+SimpleITK==2.5.7
+pyradiomics==3.1.0
+# Additional dependencies (versions not established for all stages)
+pyarrow
+nibabel
+matplotlib
+Pillow
+ipython
+# MRI segmentation requires a separate OpenMSK/nnU-Net environment,
+# including its upstream dependencies (e.g. DOSMA); see README.
